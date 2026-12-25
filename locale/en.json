@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "DingTalk notifications",
+    "description": "Send a short DingTalk robot message when a task finishes or waits for you in a session you turn on. Notifications are off by default for every session. Use the bell on a session row or the “…” session menu to turn them on or off; notification text stays in Chinese.",
+    "detail": "README.md"
+  }
+}

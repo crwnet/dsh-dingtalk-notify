@@ -1,0 +1,4 @@
+- insert:
+    - id: dingtalk-notify
+      name: "dsh-dingtalk-notify"
+      config: {}
